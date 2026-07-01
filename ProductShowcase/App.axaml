@@ -1,0 +1,15 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ProductShowcase.App"
+             xmlns:conv="using:ProductShowcase.Converters"
+             RequestedThemeVariant="Default">
+
+    <Application.Resources>
+        <conv:AssetToBitmapConverter x:Key="AssetToBitmapConverter"/>
+    </Application.Resources>
+
+    <Application.Styles>
+        <FluentTheme />
+        <StyleInclude Source="avares://ProductShowcase/Views/Generic.axaml"/>
+    </Application.Styles>
+</Application>

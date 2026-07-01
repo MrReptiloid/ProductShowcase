@@ -1,0 +1,15 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="using:ProductShowcase.Controls">
+
+    <Style Selector="controls|CarouselControl">
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Canvas Name="PART_Canvas"
+                        Background="Transparent"
+                        ClipToBounds="True"/>
+            </ControlTemplate>
+        </Setter>
+    </Style>
+
+</Styles>
